@@ -1,0 +1,117 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "tx",
+					"strict" : false
+				},
+				{
+					"name" : "led1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[5]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[4]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[0]",
+					"strict" : false
+				},
+				{
+					"name" : "main_clk",
+					"strict" : false
+				},
+				{
+					"name" : "rx",
+					"strict" : false
+				},
+				{
+					"name" : "start_btn",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[1]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[2]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[3]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[4]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[5]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[6]",
+					"strict" : false
+				},
+				{
+					"name" : "dip_sw[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

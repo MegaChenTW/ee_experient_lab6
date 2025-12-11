@@ -1,0 +1,22 @@
+
+State Machine - |lab6|RxUnit:inst3|cs
+Name cs.011 cs.010 cs.001 cs.000 cs.100 
+cs.000 0 0 0 0 0 
+cs.001 0 0 1 1 0 
+cs.010 0 1 0 1 0 
+cs.011 1 0 0 1 0 
+cs.100 0 0 0 1 1 
+
+State Machine - |lab6|oneshot:inst1|cs
+Name cs.00 cs.10 cs.01 
+cs.00 0 0 0 
+cs.01 1 0 1 
+cs.10 1 1 0 
+
+State Machine - |lab6|TxUnit:inst2|cs
+Name cs.011 cs.010 cs.001 cs.000 cs.100 
+cs.000 0 0 0 0 0 
+cs.001 0 0 1 1 0 
+cs.010 0 1 0 1 0 
+cs.011 1 0 0 1 0 
+cs.100 0 0 0 1 1 

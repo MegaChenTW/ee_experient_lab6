@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'main_clk'
+Slack : -3.021
+TNS   : -133.890
+
+Type  : Slow 1100mV 85C Model Setup 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -1.552
+TNS   : -56.997
+
+Type  : Slow 1100mV 85C Model Hold 'main_clk'
+Slack : 0.454
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.626
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'main_clk'
+Slack : -0.410
+TNS   : -24.103
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -0.394
+TNS   : -24.704
+
+Type  : Slow 1100mV 0C Model Setup 'main_clk'
+Slack : -2.939
+TNS   : -130.750
+
+Type  : Slow 1100mV 0C Model Setup 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -1.472
+TNS   : -54.944
+
+Type  : Slow 1100mV 0C Model Hold 'main_clk'
+Slack : 0.455
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.622
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'main_clk'
+Slack : -0.453
+TNS   : -26.056
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -0.394
+TNS   : -24.810
+
+Type  : Fast 1100mV 85C Model Setup 'main_clk'
+Slack : -1.425
+TNS   : -61.560
+
+Type  : Fast 1100mV 85C Model Setup 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -0.738
+TNS   : -23.485
+
+Type  : Fast 1100mV 85C Model Hold 'main_clk'
+Slack : 0.247
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.331
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'main_clk'
+Slack : -0.482
+TNS   : -4.511
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.128
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'main_clk'
+Slack : -1.310
+TNS   : -52.792
+
+Type  : Fast 1100mV 0C Model Setup 'fDiv50MHzto115200Hz:inst|fout'
+Slack : -0.600
+TNS   : -19.139
+
+Type  : Fast 1100mV 0C Model Hold 'main_clk'
+Slack : 0.233
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.298
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'main_clk'
+Slack : -0.491
+TNS   : -4.467
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fDiv50MHzto115200Hz:inst|fout'
+Slack : 0.126
+TNS   : 0.000
+
+------------------------------------------------------------

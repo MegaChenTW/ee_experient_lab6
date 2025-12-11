@@ -1,0 +1,247 @@
+|lab6
+tx <= TxUnit:inst2.tx
+reset => TxUnit:inst2.reset
+reset => RxUnit:inst3.reset
+main_clk => fDiv50MHzto115200Hz:inst.fin
+start_btn => oneshot:inst1.clk_i
+dip_sw[0] => TxUnit:inst2.TData[0]
+dip_sw[1] => TxUnit:inst2.TData[1]
+dip_sw[2] => TxUnit:inst2.TData[2]
+dip_sw[3] => TxUnit:inst2.TData[3]
+dip_sw[4] => TxUnit:inst2.TData[4]
+dip_sw[5] => TxUnit:inst2.TData[5]
+dip_sw[6] => TxUnit:inst2.TData[6]
+dip_sw[7] => TxUnit:inst2.TData[7]
+led1[0] <= seg[0].DB_MAX_OUTPUT_PORT_TYPE
+led1[1] <= seg[1].DB_MAX_OUTPUT_PORT_TYPE
+led1[2] <= seg[2].DB_MAX_OUTPUT_PORT_TYPE
+led1[3] <= seg[3].DB_MAX_OUTPUT_PORT_TYPE
+led1[4] <= seg[4].DB_MAX_OUTPUT_PORT_TYPE
+led1[5] <= seg[5].DB_MAX_OUTPUT_PORT_TYPE
+led1[6] <= seg[6].DB_MAX_OUTPUT_PORT_TYPE
+rx => RxUnit:inst3.rx
+led2[0] <= seg[7].DB_MAX_OUTPUT_PORT_TYPE
+led2[1] <= seg[8].DB_MAX_OUTPUT_PORT_TYPE
+led2[2] <= seg[9].DB_MAX_OUTPUT_PORT_TYPE
+led2[3] <= seg[10].DB_MAX_OUTPUT_PORT_TYPE
+led2[4] <= seg[11].DB_MAX_OUTPUT_PORT_TYPE
+led2[5] <= seg[12].DB_MAX_OUTPUT_PORT_TYPE
+led2[6] <= seg[13].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|TxUnit:inst2
+reset => ns.001.OUTPUTSELECT
+reset => ns.010.OUTPUTSELECT
+reset => ns.011.OUTPUTSELECT
+reset => ns.100.OUTPUTSELECT
+reset => cs.000.DATAIN
+clk => clk.IN2
+start => start.IN1
+TData[0] => TData[0].IN1
+TData[1] => TData[1].IN1
+TData[2] => TData[2].IN1
+TData[3] => TData[3].IN1
+TData[4] => TData[4].IN1
+TData[5] => TData[5].IN1
+TData[6] => TData[6].IN1
+TData[7] => TData[7].IN1
+tx <= tx~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|TxUnit:inst2|count8:U0
+rst => count.OUTPUTSELECT
+rst => count.OUTPUTSELECT
+rst => count.OUTPUTSELECT
+clk => count[0].CLK
+clk => count[1].CLK
+clk => count[2].CLK
+tdc <= WideAnd0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|TxUnit:inst2|TXshift:U1
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+load => Data.OUTPUTSELECT
+clk => Data[0].CLK
+clk => Data[1].CLK
+clk => Data[2].CLK
+clk => Data[3].CLK
+clk => Data[4].CLK
+clk => Data[5].CLK
+clk => Data[6].CLK
+clk => Data[7].CLK
+Din[0] => Data.DATAB
+Din[1] => Data.DATAB
+Din[2] => Data.DATAB
+Din[3] => Data.DATAB
+Din[4] => Data.DATAB
+Din[5] => Data.DATAB
+Din[6] => Data.DATAB
+Din[7] => Data.DATAB
+en => nData[7].OUTPUTSELECT
+en => nData[6].OUTPUTSELECT
+en => nData[5].OUTPUTSELECT
+en => nData[4].OUTPUTSELECT
+en => nData[3].OUTPUTSELECT
+en => nData[2].OUTPUTSELECT
+en => nData[1].OUTPUTSELECT
+en => nData[0].OUTPUTSELECT
+txd <= Data[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|fDiv50MHzto115200Hz:inst
+fin => fout~reg0.CLK
+fin => count[0].CLK
+fin => count[1].CLK
+fin => count[2].CLK
+fin => count[3].CLK
+fin => count[4].CLK
+fin => count[5].CLK
+fin => count[6].CLK
+fin => count[7].CLK
+fin => count[8].CLK
+fin => count[9].CLK
+fin => count[10].CLK
+fin => count[11].CLK
+fin => count[12].CLK
+fin => count[13].CLK
+fin => count[14].CLK
+fin => count[15].CLK
+fin => count[16].CLK
+fin => count[17].CLK
+fin => count[18].CLK
+fin => count[19].CLK
+fin => count[20].CLK
+fin => count[21].CLK
+fin => count[22].CLK
+fin => count[23].CLK
+fin => count[24].CLK
+fin => count[25].CLK
+fin => count[26].CLK
+fin => count[27].CLK
+fin => count[28].CLK
+fin => count[29].CLK
+fin => count[30].CLK
+fin => count[31].CLK
+fout <= fout~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|oneshot:inst1
+clk => cs~1.DATAIN
+clk_i => ns.01.DATAB
+clk_i => Selector1.IN2
+clk_i => Selector0.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|led_decoder:inst4
+din[0] => Decoder1.IN3
+din[1] => Decoder1.IN2
+din[2] => Decoder1.IN1
+din[3] => Decoder1.IN0
+din[4] => Decoder0.IN3
+din[5] => Decoder0.IN2
+din[6] => Decoder0.IN1
+din[7] => Decoder0.IN0
+dout[0] <= WideOr13.DB_MAX_OUTPUT_PORT_TYPE
+dout[1] <= WideOr12.DB_MAX_OUTPUT_PORT_TYPE
+dout[2] <= WideOr11.DB_MAX_OUTPUT_PORT_TYPE
+dout[3] <= WideOr10.DB_MAX_OUTPUT_PORT_TYPE
+dout[4] <= WideOr9.DB_MAX_OUTPUT_PORT_TYPE
+dout[5] <= WideOr8.DB_MAX_OUTPUT_PORT_TYPE
+dout[6] <= WideOr7.DB_MAX_OUTPUT_PORT_TYPE
+dout[7] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+dout[8] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+dout[9] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+dout[10] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+dout[11] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+dout[12] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+dout[13] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|RxUnit:inst3
+reset => ns.001.OUTPUTSELECT
+reset => ns.010.OUTPUTSELECT
+reset => ns.011.OUTPUTSELECT
+reset => ns.100.OUTPUTSELECT
+reset => cs.000.DATAIN
+clk => clk.IN2
+rx => rx.IN1
+RData[0] <= RXshift:U1.Dout
+RData[1] <= RXshift:U1.Dout
+RData[2] <= RXshift:U1.Dout
+RData[3] <= RXshift:U1.Dout
+RData[4] <= RXshift:U1.Dout
+RData[5] <= RXshift:U1.Dout
+RData[6] <= RXshift:U1.Dout
+RData[7] <= RXshift:U1.Dout
+ready <= ready.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|RxUnit:inst3|count8:U0
+rst => count.OUTPUTSELECT
+rst => count.OUTPUTSELECT
+rst => count.OUTPUTSELECT
+clk => count[0].CLK
+clk => count[1].CLK
+clk => count[2].CLK
+tdc <= WideAnd0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab6|RxUnit:inst3|RXshift:U1
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rst => Data.OUTPUTSELECT
+rxd => nData[7].DATAB
+clk => Dout[0]~reg0.CLK
+clk => Dout[1]~reg0.CLK
+clk => Dout[2]~reg0.CLK
+clk => Dout[3]~reg0.CLK
+clk => Dout[4]~reg0.CLK
+clk => Dout[5]~reg0.CLK
+clk => Dout[6]~reg0.CLK
+clk => Dout[7]~reg0.CLK
+clk => Data[0].CLK
+clk => Data[1].CLK
+clk => Data[2].CLK
+clk => Data[3].CLK
+clk => Data[4].CLK
+clk => Data[5].CLK
+clk => Data[6].CLK
+clk => Data[7].CLK
+en => nData[7].OUTPUTSELECT
+en => nData[6].OUTPUTSELECT
+en => nData[5].OUTPUTSELECT
+en => nData[4].OUTPUTSELECT
+en => nData[3].OUTPUTSELECT
+en => nData[2].OUTPUTSELECT
+en => nData[1].OUTPUTSELECT
+en => nData[0].OUTPUTSELECT
+ready => Dout[0]~reg0.ENA
+ready => Dout[1]~reg0.ENA
+ready => Dout[2]~reg0.ENA
+ready => Dout[3]~reg0.ENA
+ready => Dout[4]~reg0.ENA
+ready => Dout[5]~reg0.ENA
+ready => Dout[6]~reg0.ENA
+ready => Dout[7]~reg0.ENA
+Dout[0] <= Dout[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[1] <= Dout[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[2] <= Dout[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[3] <= Dout[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[4] <= Dout[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[5] <= Dout[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[6] <= Dout[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Dout[7] <= Dout[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
